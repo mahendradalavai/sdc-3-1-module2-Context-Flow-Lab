@@ -1,0 +1,6 @@
+{
+  "name": "Context Flow Lab",
+  "description": "Design, analyze, and test multi-turn chatbot context flows, memory strategies, and follow-up question handling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
